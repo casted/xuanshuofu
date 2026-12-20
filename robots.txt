@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://casted.github.io/xuanshuofu/sitemap.xml
