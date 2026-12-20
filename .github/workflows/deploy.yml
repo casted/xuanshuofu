@@ -1,0 +1,55 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-gh-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Install Ruby and locked dependencies
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3.5"
+          bundler-cache: true
+
+      - name: Build al-folio
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --trace
+
+      - name: Check the project paths and downloads
+        shell: bash
+        run: |
+          set -eu
+          for page in index.html publications/index.html about/index.html cv/index.html 404.html; do
+            test -s "_site/$page"
+          done
+          for file in style.css sky.js portrait.webp CV.pdf papers.bib; do
+            test -s "_site/assets/orbit/$file"
+            grep -qF "/xuanshuofu/assets/orbit/$file" _site/index.html
+          done
+          test -s _site/assets/orbit/sky.webp
+          touch _site/.nojekyll
+
+      - name: Update gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: gh-pages
+          folder: _site
+          clean-exclude: |
+            CNAME
