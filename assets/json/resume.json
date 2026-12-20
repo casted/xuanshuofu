@@ -1,0 +1,41 @@
+{
+  "basics": {
+    "name": "Xuanshuo Fu",
+    "label": "Computer vision and machine learning theory",
+    "email": "xuanshuo@cvc.uab.es",
+    "location": {
+      "city": "Barcelona",
+      "countryCode": "ES"
+    },
+    "profiles": [
+      {
+        "network": "Google Scholar",
+        "username": "Xuanshuo Fu",
+        "url": "https://scholar.google.com/citations?user=q6sElbEAAAAJ"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Universitat Autònoma de Barcelona",
+      "area": "Computer Science",
+      "studyType": "PhD",
+      "startDate": "2023-09",
+      "endDate": "2026-12"
+    },
+    {
+      "institution": "Harbin Engineering University",
+      "area": "Network Security Technology and Engineering",
+      "studyType": "Master's",
+      "startDate": "2020-09",
+      "endDate": "2023-06"
+    },
+    {
+      "institution": "Northeast Normal University",
+      "area": "Computer Science and Technology",
+      "studyType": "BSc",
+      "startDate": "2015-09",
+      "endDate": "2019-06"
+    }
+  ]
+}

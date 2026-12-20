@@ -1,0 +1,32 @@
+cv:
+  name: Xuanshuo Fu
+  label: Computer vision and machine learning theory
+  email: xuanshuo@cvc.uab.es
+  location: Barcelona, Spain
+  sections:
+    Education:
+      - institution: Universitat Autònoma de Barcelona
+        location: Barcelona, Spain
+        area: Computer Science
+        degree: PhD
+        start_date: 2023-09
+        end_date: 2026-12
+        highlights:
+          - Supervised by Javier Vazquez-Corral and Lei Kang at the Computer Vision Center.
+          - Joan Oró (FI) Predoctoral Fellowship · Government of Catalonia, 2024
+      - institution: Harbin Engineering University
+        location: Harbin, China
+        area: Network Security Technology and Engineering
+        degree: Master's
+        start_date: 2020-09
+        end_date: 2023-06
+      - institution: Northeast Normal University
+        location: Changchun, China
+        area: Computer Science and Technology
+        degree: BSc
+        start_date: 2015-09
+        end_date: 2019-06
+    Teaching:
+      - name: Teaching Assistant
+        start_date: 2020-09
+        end_date: 2022-01

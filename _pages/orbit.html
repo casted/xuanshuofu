@@ -1,0 +1,136 @@
+---
+layout: null
+title: Home
+permalink: /
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Xuanshuo Fu · Computer Vision and Machine Learning Theory</title>
+<meta name="description" content="Xuanshuo Fu’s research on low-level vision, model generalization, mathematical optimization and geometric deep learning. Publications and CV.">
+<link rel="canonical" href="{{ '/' | absolute_url }}">
+<link rel="stylesheet" href="{{ '/assets/orbit/style.css' | relative_url }}"></head>
+<body><main id="home"><div class="space"><canvas aria-hidden="true"></canvas></div>
+<div class="panel">
+<nav><a href="#home">Xuanshuo Fu</a><a href="#publications">Publications</a><a href="#cv">CV</a></nav>
+<header>
+<div class="identity"><h1>Xuanshuo Fu</h1>
+<p class="role">Computer vision and machine learning theory</p></div>
+<div class="bio">
+<p>I completed my PhD in Computer Science at the Universitat Autònoma de Barcelona (UAB) in December 2026. At the <a href="https://color-cvc.github.io/team/">Computer Vision Center</a> (CVC), I worked under the supervision of <a href="https://scholar.google.com/citations?user=gjnuPMoAAAAJ&amp;hl=zh-CN">Javier Vazquez-Corral</a> and <a href="https://scholar.google.com/citations?user=qDw6-z8AAAAJ&amp;hl=zh-CN">Lei Kang</a>. In 2024, I received one of the 304 <a href="https://agaur.gencat.cat/en/detalls/article/Convocatoria-Joan-Oro-FI-2024">Joan Oró (FI) predoctoral fellowships</a> awarded by the Government of Catalonia.</p>
+<p>My doctoral work in low-level vision focused on <strong>bit-depth restoration</strong> and <strong>low-light image enhancement</strong>. I also studied <strong>text recognition in low-light scenes</strong>, which drew my attention to how well models generalize across lighting conditions.</p>
+<p>I use mathematical optimization to study how the geometry of the loss landscape affects generalization. In our <a href="#fu2026sharpnessaware">work on sharpness-aware optimization</a>, Lei Kang and I characterized flatness by averaging the loss over nearby parameter values. This let us derive a generalization bound without assuming that the loss is twice differentiable.</p>
+<p>My work on <a href="#wang2026from">out-of-distribution detection for graphs</a> motivates my interest in geometric deep learning, particularly how graph structure shapes learning dynamics and generalization.</p>
+</div>
+<aside><img src="{{ '/assets/orbit/portrait.webp' | relative_url }}" alt="Ink and gold portrait of Xuanshuo Fu" width="720" height="720"><a href="mailto:xuanshuo@cvc.uab.es">xuanshuo@cvc.uab.es</a><a href="https://scholar.google.com/citations?view_op=list_works&amp;hl=zh-CN&amp;user=q6sElbEAAAAJ&amp;sortby=pubdate">Google Scholar</a><small>Barcelona, Spain</small></aside>
+</header></div></main>
+<div class="body">
+<section id="publications"><div class="row"><h2>Publications</h2><a href="{{ '/assets/orbit/papers.bib' | relative_url }}" download="Xuanshuo-Fu.bib">Download BibTeX</a></div>
+<div class="row search"><input type="search" aria-label="Filter publications" placeholder="Filter by title, author, venue or year"><output aria-live="polite">14 papers</output></div><p hidden id="empty">No matches. <button>Clear filter</button></p>
+<section class="year"><h3>2026</h3><article id="fu2026ecgkanformer"><span>ICPRW</span><div><h4><a href="https://doi.org/10.1007/978-3-032-39379-1_22">ECG-KanFormer: Multi-label ECG Signal Classification Based on KAN and Transformer</a></h4><p><strong>Xuanshuo Fu</strong>, Lei Kang, Javier Vazquez-Corral</p><i>International Conference on Pattern Recognition Workshops, 2026</i><div class="tools"><a href="https://doi.org/10.1007/978-3-032-39379-1_22">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@inproceedings&#123;fu2026ecgkanformer,
+  title = &#123;&#123;ECG-KanFormer: Multi-label ECG Signal Classification Based on KAN and Transformer&#125;&#125;,
+  author = &#123;Xuanshuo Fu and Lei Kang and Javier Vazquez-Corral&#125;,
+  booktitle = &#123;International Conference on Pattern Recognition Workshops&#125;,
+  year = &#123;2026&#125;,
+  doi = &#123;10.1007/978-3-032-39379-1_22&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="kang2026dualstage"><span>ICPRW</span><div><h4><a href="https://doi.org/10.1007/978-3-032-39379-1_20">Dual-Stage Self-attention for Contrastive EEG-Image Alignment</a></h4><p>Lei Kang, <strong>Xuanshuo Fu</strong>, Xim Cerda-Company, Ernest Valveny, Dimosthenis Karatzas</p><i>International Conference on Pattern Recognition Workshops, 2026</i><div class="tools"><a href="https://doi.org/10.1007/978-3-032-39379-1_20">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@inproceedings&#123;kang2026dualstage,
+  title = &#123;&#123;Dual-Stage Self-attention for Contrastive EEG-Image Alignment&#125;&#125;,
+  author = &#123;Lei Kang and Xuanshuo Fu and Xim Cerda-Company and Ernest Valveny and Dimosthenis Karatzas&#125;,
+  booktitle = &#123;International Conference on Pattern Recognition Workshops&#125;,
+  year = &#123;2026&#125;,
+  doi = &#123;10.1007/978-3-032-39379-1_20&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="fu2026when"><span>ICPRW</span><div><h4><a href="https://doi.org/10.1007/978-3-032-39385-2_15">When Enhancement Hurts Recognition: Objective Misalignment in Low-Light Scene Text Recognition</a></h4><p><strong>Xuanshuo Fu</strong>, Lei Kang, Ernest Valveny, Dimosthenis Karatzas, Javier Vazquez-Corral</p><i>International Conference on Pattern Recognition Workshops, 2026</i><div class="tools"><a href="https://doi.org/10.1007/978-3-032-39385-2_15">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@inproceedings&#123;fu2026when,
+  title = &#123;&#123;When Enhancement Hurts Recognition: Objective Misalignment in Low-Light Scene Text Recognition&#125;&#125;,
+  author = &#123;Xuanshuo Fu and Lei Kang and Ernest Valveny and Dimosthenis Karatzas and Javier Vazquez-Corral&#125;,
+  booktitle = &#123;International Conference on Pattern Recognition Workshops&#125;,
+  year = &#123;2026&#125;,
+  doi = &#123;10.1007/978-3-032-39385-2_15&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="fu2026simi"><span>ICIP</span><div><h4><a href="https://doi.org/10.1109/icip61757.2026.11630521">SIMI: Self-Information Mining Network for Low-Light Image Enhancement</a></h4><p><strong>Xuanshuo Fu</strong>, Lei Kang, Javier Vazquez-Corral</p><i>2026 IEEE International Conference on Image Processing (ICIP), 2026</i><div class="tools"><a href="https://doi.org/10.1109/icip61757.2026.11630521">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@inproceedings&#123;fu2026simi,
+  title = &#123;&#123;SIMI: Self-Information Mining Network for Low-Light Image Enhancement&#125;&#125;,
+  author = &#123;Xuanshuo Fu and Lei Kang and Javier Vazquez-Corral&#125;,
+  booktitle = &#123;2026 IEEE International Conference on Image Processing (ICIP)&#125;,
+  year = &#123;2026&#125;,
+  doi = &#123;10.1109/icip61757.2026.11630521&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="fu2026reading"><span>ICPR</span><div><h4><a href="https://doi.org/10.1007/978-3-032-31452-9_9">Reading in the Dark: Low-Light Scene Text Recognition</a></h4><p><strong>Xuanshuo Fu</strong>, Lei Kang, Ernest Valveny, Dimosthenis Karatzas, Javier Vazquez-Corral</p><i>International Conference on Pattern Recognition, 2026</i><div class="tools"><a href="https://doi.org/10.1007/978-3-032-31452-9_9">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@inproceedings&#123;fu2026reading,
+  title = &#123;&#123;Reading in the Dark: Low-Light Scene Text Recognition&#125;&#125;,
+  author = &#123;Xuanshuo Fu and Lei Kang and Ernest Valveny and Dimosthenis Karatzas and Javier Vazquez-Corral&#125;,
+  booktitle = &#123;International Conference on Pattern Recognition&#125;,
+  year = &#123;2026&#125;,
+  doi = &#123;10.1007/978-3-032-31452-9_9&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="fu2026sharpnessaware"><span>TMLR</span><div><h4><a href="https://openreview.net/forum?id=29Zg9k5NCo">Sharpness-Aware Minimization Driven by Local-Integrability Flatness</a></h4><p><strong>Xuanshuo Fu</strong>, Lei Kang</p><i>Transactions on Machine Learning Research, 2026</i><div class="tools"><a href="https://openreview.net/forum?id=29Zg9k5NCo">Paper</a><a href="https://openreview.net/pdf?id=29Zg9k5NCo">PDF</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@article&#123;fu2026sharpnessaware,
+  title = &#123;&#123;Sharpness-Aware Minimization Driven by Local-Integrability Flatness&#125;&#125;,
+  author = &#123;Xuanshuo Fu and Lei Kang&#125;,
+  journal = &#123;Transactions on Machine Learning Research&#125;,
+  year = &#123;2026&#125;,
+  url = &#123;https://openreview.net/forum?id=29Zg9k5NCo&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="fu2026diffusionbased"><span>ICRA</span><div><h4><a href="https://doi.org/10.1109/icra57385.2026.11696266">Diffusion-Based Low-Light Image Enhancement with Color and Luminance Priors</a></h4><p><strong>Xuanshuo Fu</strong>, Lei Kang, Javier Vazquez-Corral</p><i>2026 IEEE International Conference on Robotics and Automation (ICRA), 2026</i><div class="tools"><a href="https://doi.org/10.1109/icra57385.2026.11696266">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@inproceedings&#123;fu2026diffusionbased,
+  title = &#123;&#123;Diffusion-Based Low-Light Image Enhancement with Color and Luminance Priors&#125;&#125;,
+  author = &#123;Xuanshuo Fu and Lei Kang and Javier Vazquez-Corral&#125;,
+  booktitle = &#123;2026 IEEE International Conference on Robotics and Automation (ICRA)&#125;,
+  year = &#123;2026&#125;,
+  doi = &#123;10.1109/icra57385.2026.11696266&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="kang2026preserving"><span>PR</span><div><h4><a href="https://doi.org/10.1016/j.patcog.2025.112411">Preserving privacy without compromising accuracy: Machine unlearning for handwritten text recognition</a></h4><p>Lei Kang, <strong>Xuanshuo Fu</strong>, Lluis Gomez, Alicia Fornés, Ernest Valveny, Dimosthenis Karatzas</p><i>Pattern Recognition, 2026</i><div class="tools"><a href="https://doi.org/10.1016/j.patcog.2025.112411">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@article&#123;kang2026preserving,
+  title = &#123;&#123;Preserving privacy without compromising accuracy: Machine unlearning for handwritten text recognition&#125;&#125;,
+  author = &#123;Lei Kang and Xuanshuo Fu and Lluis Gomez and Alicia Fornés and Ernest Valveny and Dimosthenis Karatzas&#125;,
+  journal = &#123;Pattern Recognition&#125;,
+  year = &#123;2026&#125;,
+  doi = &#123;10.1016/j.patcog.2025.112411&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="wang2026from"><span>AAAI</span><div><h4><a href="https://doi.org/10.1609/aaai.v40i19.38617">From Subtle to Significant: Prompt-Driven Self-Improving Optimization in Test-Time Graph OOD Detection</a></h4><p>Luzhi Wang, <strong>Xuanshuo Fu</strong>, He Zhang, Chuang Liu, Xiaobao Wang, Hongbo Liu</p><i>Proceedings of the AAAI Conference on Artificial Intelligence, 2026</i><div class="tools"><a href="https://doi.org/10.1609/aaai.v40i19.38617">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@inproceedings&#123;wang2026from,
+  title = &#123;&#123;From Subtle to Significant: Prompt-Driven Self-Improving Optimization in Test-Time Graph OOD Detection&#125;&#125;,
+  author = &#123;Luzhi Wang and Xuanshuo Fu and He Zhang and Chuang Liu and Xiaobao Wang and Hongbo Liu&#125;,
+  booktitle = &#123;Proceedings of the AAAI Conference on Artificial Intelligence&#125;,
+  year = &#123;2026&#125;,
+  doi = &#123;10.1609/aaai.v40i19.38617&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+</section><section class="year"><h3>2025</h3><article id="kang2025llmdriven"><span>ICDAR</span><div><h4><a href="https://doi.org/10.1007/978-3-032-04624-6_36">LLM-Driven Medical Document Analysis: Enhancing Trustworthy Pathology and Differential Diagnosis</a></h4><p>Lei Kang, <strong>Xuanshuo Fu</strong>, Oriol Ramos Terrades, Javier Vazquez-Corral, Ernest Valveny, Dimosthenis Karatzas</p><i>International Conference on Document Analysis and Recognition, 2025</i><div class="tools"><a href="https://doi.org/10.1007/978-3-032-04624-6_36">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@inproceedings&#123;kang2025llmdriven,
+  title = &#123;&#123;LLM-Driven Medical Document Analysis: Enhancing Trustworthy Pathology and Differential Diagnosis&#125;&#125;,
+  author = &#123;Lei Kang and Xuanshuo Fu and Oriol Ramos Terrades and Javier Vazquez-Corral and Ernest Valveny and Dimosthenis Karatzas&#125;,
+  booktitle = &#123;International Conference on Document Analysis and Recognition&#125;,
+  year = &#123;2025&#125;,
+  doi = &#123;10.1007/978-3-032-04624-6_36&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="kang2025a"><span>Math.</span><div><h4><a href="https://doi.org/10.3390/math13172851">A Benchmark for Symbolic Reasoning from Pixel Sequences: Grid-Level Visual Completion and Correction</a></h4><p>Lei Kang, <strong>Xuanshuo Fu</strong>, Mohamed Ali Souibgui, Andrey Barsky, Lluis Gomez, Javier Vazquez-Corral, Alicia Fornés, Ernest Valveny, Dimosthenis Karatzas</p><i>Mathematics, 2025</i><div class="tools"><a href="https://doi.org/10.3390/math13172851">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@article&#123;kang2025a,
+  title = &#123;&#123;A Benchmark for Symbolic Reasoning from Pixel Sequences: Grid-Level Visual Completion and Correction&#125;&#125;,
+  author = &#123;Lei Kang and Xuanshuo Fu and Mohamed Ali Souibgui and Andrey Barsky and Lluis Gomez and Javier Vazquez-Corral and Alicia Fornés and Ernest Valveny and Dimosthenis Karatzas&#125;,
+  journal = &#123;Mathematics&#125;,
+  year = &#123;2025&#125;,
+  doi = &#123;10.3390/math13172851&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="fu2025bitdepth"><span>SPL</span><div><h4><a href="https://doi.org/10.1109/lsp.2025.3582190">Bit-Depth Color Recovery via Off-the-Shelf Super-Resolution Models</a></h4><p><strong>Xuanshuo Fu</strong>, Danna Xue, Javier Vazquez-Corral</p><i>IEEE Signal Processing Letters, 2025</i><div class="tools"><a href="https://doi.org/10.1109/lsp.2025.3582190">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@article&#123;fu2025bitdepth,
+  title = &#123;&#123;Bit-Depth Color Recovery via Off-the-Shelf Super-Resolution Models&#125;&#125;,
+  author = &#123;Xuanshuo Fu and Danna Xue and Javier Vazquez-Corral&#125;,
+  journal = &#123;IEEE Signal Processing Letters&#125;,
+  year = &#123;2025&#125;,
+  doi = &#123;10.1109/lsp.2025.3582190&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+</section><section class="year"><h3>2023</h3><article id="liu2023a"><span>Radio Eng.</span><div><h4><a href="https://wxdg.cbpt.cnki.net/portal/journal/portal/client/paper/0e3ef90b19c0485d227b85f69d297102">A Parallel GNN for 3D Point Cloud Object Detection</a></h4><p>Shuyong Liu, <strong>Xuanshuo Fu</strong>, Chao Li</p><i>Radio Engineering, 2023</i><div class="tools"><a href="https://wxdg.cbpt.cnki.net/portal/journal/portal/client/paper/0e3ef90b19c0485d227b85f69d297102">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@article&#123;liu2023a,
+  title = &#123;&#123;A Parallel GNN for 3D Point Cloud Object Detection&#125;&#125;,
+  author = &#123;Shuyong Liu and Xuanshuo Fu and Chao Li&#125;,
+  journal = &#123;Radio Engineering&#125;,
+  year = &#123;2023&#125;,
+  url = &#123;https://wxdg.cbpt.cnki.net/portal/journal/portal/client/paper/0e3ef90b19c0485d227b85f69d297102&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+<article id="fu2023mclnet"><span>BSPC</span><div><h4><a href="https://doi.org/10.1016/j.bspc.2022.104319">MCLNet: An multidimensional convolutional lightweight network for gastric histopathology image classification</a></h4><p><strong>Xuanshuo Fu</strong>, Shuyong Liu, Chao Li, Jingbo Sun</p><i>Biomedical Signal Processing and Control, 2023</i><div class="tools"><a href="https://doi.org/10.1016/j.bspc.2022.104319">Paper</a><button aria-expanded="false">BibTeX</button></div><div hidden><pre>@article&#123;fu2023mclnet,
+  title = &#123;&#123;MCLNet: An multidimensional convolutional lightweight network for gastric histopathology image classification&#125;&#125;,
+  author = &#123;Xuanshuo Fu and Shuyong Liu and Chao Li and Jingbo Sun&#125;,
+  journal = &#123;Biomedical Signal Processing and Control&#125;,
+  year = &#123;2023&#125;,
+  doi = &#123;10.1016/j.bspc.2022.104319&#125;
+&#125;</pre><button class="copy">Copy</button></div></div></article>
+</section>
+</section>
+<section id="cv"><div class="row"><h2>CV</h2><a href="{{ '/assets/orbit/CV.pdf' | relative_url }}" download="Xuanshuo-Fu-CV.pdf">Full CV (PDF)</a></div>
+<h3>Education</h3>
+<dl><dt>Sep 2023 – Dec 2026</dt><dd>PhD in Computer Science<br><small>Universitat Autònoma de Barcelona, Spain</small><br><small>Supervisors at CVC · <a href="https://scholar.google.com/citations?user=gjnuPMoAAAAJ&amp;hl=zh-CN">Javier Vazquez-Corral</a> and <a href="https://scholar.google.com/citations?user=qDw6-z8AAAAJ&amp;hl=zh-CN">Lei Kang</a></small><br><small>Joan Oró (FI) Predoctoral Fellowship · Government of Catalonia, 2024</small></dd>
+<dt>Sep 2020 – Jun 2023</dt><dd>Master’s in Network Security Technology and Engineering<br><small>Harbin Engineering University, China</small></dd>
+<dt>Sep 2015 – Jun 2019</dt><dd>BSc in Computer Science and Technology<br><small>Northeast Normal University, China</small></dd></dl>
+<h3>Teaching</h3><dl><dt>Sep 2020 – Jan 2022</dt><dd>Teaching Assistant</dd></dl>
+</section>
+<footer class="row"><a href="mailto:xuanshuo@cvc.uab.es">xuanshuo@cvc.uab.es</a><a href="#home">Back to top</a></footer>
+</div><script src="{{ '/assets/orbit/sky.js' | relative_url }}"></script></body></html>
